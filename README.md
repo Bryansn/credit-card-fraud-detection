@@ -15,7 +15,11 @@ Credit Card Transactions Fraud Detection Dataset from Kaggle.
 ## How to Run
 1. Open the notebook in Jupyter or Kaggle.
 2. Install required libraries.
-3. Run all cells in order.
+    - pandas
+    - numpy
+    - matplotlib
+    - scikit-learn
+4. Run all cells in order.
 
 ## Main Code Sections
 - Data preprocessing
